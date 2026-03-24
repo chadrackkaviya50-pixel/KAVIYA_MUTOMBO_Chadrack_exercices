@@ -1,0 +1,8 @@
+# Question 24 – Réseau local simple (placeholder)
+Ce fichier est un substitut textuel pour la topologie demandée dans Packet Tracer.
+Pour créer le réseau :
+1. Placez deux PC, un switch et un routeur dans Packet Tracer.
+2. Connectez les PC au switch et le switch au routeur.
+3. Configurez le routeur avec l’adresse 192.168.1.1/24 et les PC avec 192.168.1.10/24 et 192.168.1.11/24 (passerelle : 192.168.1.1).
+4. Testez la connectivité avec `ping`.
+Ce fichier n’est pas un vrai fichier .pkt, il décrit simplement la topologie à réaliser.

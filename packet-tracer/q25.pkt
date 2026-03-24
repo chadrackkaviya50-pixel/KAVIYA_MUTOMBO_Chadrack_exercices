@@ -1,0 +1,6 @@
+# Question 25 – Réseau avec deux sous-réseaux (placeholder)
+Dans Packet Tracer, construisez une topologie avec quatre PC, deux switches et un routeur central :
+- PC1 et PC2 sur le sous‑réseau 192.168.10.0/24, connectés au premier switch.
+- PC3 et PC4 sur le sous‑réseau 192.168.20.0/24, connectés au deuxième switch.
+- Le routeur possède deux interfaces configurées en 192.168.10.1/24 et 192.168.20.1/24 pour assurer le routage entre les deux réseaux.
+Ce fichier sert uniquement à documenter la structure ; il ne remplace pas un vrai projet Packet Tracer.

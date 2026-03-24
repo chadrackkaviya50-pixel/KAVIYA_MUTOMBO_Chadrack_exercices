@@ -1,0 +1,7 @@
+# Question 26 – Réseau avec serveur (placeholder)
+Pour réaliser ce scénario dans Packet Tracer :
+1. Placez un switch, trois PC et un serveur.
+2. Connectez tous les équipements au switch et attribuez des adresses IP dans le réseau 192.168.30.0/24.
+3. Activez un service (HTTP ou DNS) sur le serveur et configurez les PC pour utiliser l’adresse du serveur comme passerelle/DNS si nécessaire.
+4. Vérifiez que les clients peuvent joindre le serveur et accéder à la page web ou résoudre le nom configuré.
+Ce fichier n’est qu’une description textuelle et non un fichier Packet Tracer fonctionnel.
